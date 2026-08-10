@@ -1,0 +1,10 @@
+img1 = imread("lab3photo1.jpg")
+img2 = imread("lab3photo2.jpg")
+
+gray1 = rgb2gray(img1);
+gray2 = rgb2gray(img2);
+figure('Name', 'Исходные изображения', 'NumberTitle', 'off');
+subplot(2,2,1); imshow(img1); title('Цветное изображение 1 (peppers)');
+subplot(2,2,2); imshow(gray1); title('Grayscale 1');
+subplot(2,2,3); imshow(img2); title('Цветное изображение 2 (football)');
+subplot(2,2,4); imshow(gray2); title('Grayscale 2');
